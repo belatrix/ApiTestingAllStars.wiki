@@ -1,6 +1,6 @@
 ## [Class] Test Case Name
 #### Endpoint
-<base_url>/v1/{project_id}/{suite_id}/
+{base_url}/v1/{project_id}/{suite_id}/
 
 #### Request
 POST
