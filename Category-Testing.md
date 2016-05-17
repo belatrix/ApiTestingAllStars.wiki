@@ -38,7 +38,7 @@
 
 ### **Subcategory to Category**
 
-**Description:** Provides the list of all the categories where the entered subcategory can be used    
+**Description:** Provides the list of all the categories where the entered subcategory can be used, for testing purposes all the categories id obtained from the previous testing will be use for this test      
 **Endpoint:** /api/category/subcategory/{subcategory_id}/   
 **Request:** GET    
 **Params:**
